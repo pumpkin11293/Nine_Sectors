@@ -1,0 +1,14 @@
+{
+  "name": "NINE_SECTORS",
+  "short_name": "NINE_SECTORS",
+  "start_url": "./Nine_Sectors_game_touch_fullscreen.html",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": [
+    "fullscreen",
+    "standalone"
+  ],
+  "background_color": "#06080c",
+  "theme_color": "#06080c",
+  "orientation": "any"
+}
